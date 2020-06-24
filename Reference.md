@@ -1,4 +1,9 @@
 # Main 
+`start()`: Inits the TFT screen and draws page 0
+
+`navigatePage()`: Used to navigate between pages
+
+`checkPage()`: Call regularly to make your application responsible to touches
 # Elements
 ## Buttons
 `addbutton()`: Adds a new button
@@ -54,3 +59,13 @@
 `drawSlider()`: Draws a slider
 
 `undrawSlider()`: Hides a slider until it's redrawn
+# Other functions
+`Centre()`: Calculates the required position to center-align an object
+
+`calculateListY`: Calculates the Y position of a button in a list of buttons
+
+`inRegion()`: Returns true if the given coordinate is inside a given range
+
+`Touch_getXY()`: Reads touch
+
+`Reset()`: Soft-resets the Arduino board
