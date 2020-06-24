@@ -1,5 +1,5 @@
 To make an application using this library, you have to:
-1. [Reference the library and configure it](../)
+1. [Reference the library and configure it](../wiki/)
 2. Build the pages using `addbutton()`, `addlabel()`, `addcheckBox()` and `addslider`
 3. Call `start()` to init the TFT screen and render the first page
 4. Call `checkPage()` to make the application responsive
