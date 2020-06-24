@@ -1,0 +1,56 @@
+# Main 
+# Elements
+## Buttons
+`addbutton()`: Adds a new button
+
+`button_pressed[page][index]`: Indicates whether a button is pressed
+### Modification
+`changeButtonProperty()`: Modifies a button
+### Don't use:
+`drawButton()`: Draws a button
+
+`undrawButton()`: Hides a button until it's redrawn
+## Labels
+`addlabel()`: Adds a new label
+### Modification
+`changeLabelXPos()`: Changes the X position of a label
+
+`changeLabelYPos()`: Changes the Y position of a label
+
+`changeLabelText()`: Changes the text of a label
+
+`changeLabelTextColor()`: Changes the color of a label
+
+`changeLabelFont()`: Changes the font object used when drawing a label
+
+`changeLabelEnabled()`: Disables or enables a label
+
+`changeLabelVisible()`: Shows or hides a label
+
+`changeLabelTextSize()`: Changes the zoom of a label (makes it jagged)
+### Don't use:
+`drawlabel()`: Draws a label
+
+`undrawlabel()`: Hides a label until it's redrawn
+## Check-boxes
+`addcheckBox()`: Adds a new check-box
+
+`checkbox_checked[page][index]`: Indicates whether a check-box is checked
+### Modification
+`changeCheckBoxChecked()`: Checks or unchecks the check-box
+
+`changeCheckBoxEnabled()`: Enables or disables the check-box
+
+`changeCheckBoxVisible()`: Shows or hides the check-box
+### Don't use:
+`drawCheckBox()`: Draws a ckeck-box
+
+`undrawCheckBox()`: Hides a check-box until it's redrawn
+## Sliders
+`addslider()`: Adds a new slider
+
+`getSliderValue()`: Gets the value of a slider
+### Don't use:
+`drawSlider()`: Draws a slider
+
+`undrawSlider()`: Hides a slider until it's redrawn
