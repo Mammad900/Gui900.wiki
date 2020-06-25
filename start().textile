@@ -1,3 +1,5 @@
+h1. <pre><code>void start()</code></pre>
+
 h2. Summary
 
 Starts the TFT screen and renders the first page (page 0)
@@ -9,6 +11,17 @@ None
 h2. Returns
 
 Nothing
+
+h2. Example
+
+<pre><code>void setup(){
+    addlabel(0,CENTER,CENTER,"This is demo app",TFT_WHITE,&FreeSans9pt7b);
+    start();
+}</code></pre>
+
+h4. Output
+
+After the TFT screen has started, you can see 'This is demo app' in the middle of the screen.
 
 h2. Source
 
