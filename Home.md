@@ -11,9 +11,9 @@
 3. Adjust the constants specific to your project.
 # Reference
 ## Main 
-`start()`: Inits the TFT screen and draws page 0
+[`start()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/start()): Inits the TFT screen and draws page 0
 
-`navigatePage()`: Used to navigate between pages
+[`navigatePage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/navigatePage()): Used to navigate between pages
 
 `checkPage()`: Call regularly to make your application responsible to touches
 ## Elements
