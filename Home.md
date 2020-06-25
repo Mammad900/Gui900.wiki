@@ -15,7 +15,7 @@
 
 [`navigatePage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/navigatePage()): Used to navigate between pages
 
-`checkPage()`: Call regularly to make your application responsible to touches
+[`checkPage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkPage()): Call regularly to make your application responsible to touches
 ## Elements
 ### Buttons
 `addbutton()`: Adds a new button
