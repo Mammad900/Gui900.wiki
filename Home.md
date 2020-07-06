@@ -18,7 +18,7 @@
 [`checkPage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkPage()): Call regularly to make your application responsible to touches
 ## Elements
 ### Buttons
-`addbutton()`: Adds a new button
+[`addbutton()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addbutton()): Adds a new button
 
 `button_pressed[page][index]`: Indicates whether a button is pressed
 ##### Modification
