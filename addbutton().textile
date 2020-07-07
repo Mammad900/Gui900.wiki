@@ -1,4 +1,4 @@
-h1. <pre><code>int addbutton(int page, uint16_t X, uint16_t Y, uint16_t Width, uint16_t Height, String text, uint16_t textcolor=TFT_WHITE, uint16_t backcolor=TFT_DARKGREY, uint16_t bordercolor=AUTO, bool enabled = true, bool visible = true,int radius=0,int XtextOffset=0,int YtextOffset=0) </code></pre>
+h1. <pre><code>addbutton(page, X, Y, Width, Height, text, textcolor, backcolor, bordercolor, enabled, visible, radius, XtextOffset, YtextOffset ) </code></pre>
 
 h2. Summary
 
