@@ -1,4 +1,4 @@
-h1. <pre><code>void checkPage()</code></pre>
+h1. <pre><code>checkPage()</code></pre>
 
 h2. Summary
 
