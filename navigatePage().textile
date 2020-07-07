@@ -1,4 +1,4 @@
-h1. <pre><code>void navigatePage( int page )</code></pre>
+h1. <pre><code>navigatePage( page )</code></pre>
 
 h2. Summary
 
