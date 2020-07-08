@@ -22,7 +22,7 @@
 
 [`button_pressed[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/button_pressed): Indicates whether a button is pressed
 ##### Modification
-`changeButtonProperty()`: Modifies a button
+[`changeButtonProperty()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeButtonProperty()): Modifies a button
 ##### Don't use:
 `drawButton()`: Draws a button
 
