@@ -1,0 +1,30 @@
+h1. <pre><code>changeButtonProperty(page, index, property, value, type) </code></pre>
+
+h2. Summary
+
+Changes a property of a button (Modifies a button)
+
+h2. Parameters
+
+# Page (<code>int</code>) : The number of the page which contains the button
+# Index (<code>int</code>) : The index of the button relative to the page
+# Property (<code>int</code>) : The name of the property to change.
+# Value (<code>int, bool, String</code>) : The new value for the property
+# Type (<code>int, bool, String</code>) : A dummy value (<code>0</code>, <code>false</code>, <code>""</code>) with the same type as previous parameter for compiler disambiguation
+
+h3. Acceptable values for Property
+
+* <code>XPOS</code> : X position. Acceptable types: int (Recommended), bool (true=1 false=0)
+* <code>YPOS</code> : Y position. Acceptable types: int (Recommended), bool (true=1 false=0)
+* <code>HEIGHT</code> : Height. Acceptable types: int (Recommended), bool (true=1 false=0)
+* <code>WIDTH</code> : Width. Acceptable types: int (Recommended), bool (true=1 false=0)
+* <code>TEXT</code> : Text. Acceptable types: String (Recommended), int (string representation), bool (true='True' false='False')
+* <code>TEXT_COLOR</code> : Text color. Acceptable types: int (16-bit color), bool (true=white false=black)
+* <code>BACK_COLOR</code> : Background color. Acceptable types: int (16-bit color), bool (true=white false=black)
+* <code>BORDER_COLOR</code> : Border color. Acceptable types: int (16-bit color), bool (true=white false=black)
+* <code>ENABLED</code> : Enabled. Acceptable types: bool (Recommended, false=disabled true=enabled), int (enabled if 1, else disabled)
+* <code>VISIBLE</code> : Visible. Acceptable types: bool (Recommended, false=hidden true=visible), int (visible if 1, else hidden)
+
+h2. Returns
+
+Nothing
