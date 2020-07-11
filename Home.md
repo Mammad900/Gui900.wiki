@@ -23,10 +23,6 @@
 [`button_pressed[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/button_pressed): Indicates whether a button is pressed
 ##### Modification
 [`changeButtonProperty()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeButtonProperty()): Modifies a button
-##### Don't use:
-`drawButton()`: Draws a button
-
-`undrawButton()`: Hides a button until it's redrawn
 ### Labels
 `addlabel()`: Adds a new label
 ##### Modification
@@ -45,10 +41,6 @@
 `changeLabelVisible()`: Shows or hides a label
 
 `changeLabelTextSize()`: Changes the zoom of a label (makes it jagged)
-#### Don't use:
-`drawlabel()`: Draws a label
-
-`undrawlabel()`: Hides a label until it's redrawn
 ### Check-boxes
 `addcheckBox()`: Adds a new check-box
 
@@ -59,18 +51,10 @@
 `changeCheckBoxEnabled()`: Enables or disables the check-box
 
 `changeCheckBoxVisible()`: Shows or hides the check-box
-##### Don't use:
-`drawCheckBox()`: Draws a ckeck-box
-
-`undrawCheckBox()`: Hides a check-box until it's redrawn
 ### Sliders
 `addslider()`: Adds a new slider
 
 `getSliderValue()`: Gets the value of a slider
-##### Don't use:
-`drawSlider()`: Draws a slider
-
-`undrawSlider()`: Hides a slider until it's redrawn
 ## Other functions
 `Centre()`: Calculates the required position to center-align an object
 
