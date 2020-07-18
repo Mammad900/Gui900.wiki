@@ -18,8 +18,8 @@ h2. Parameters
 # enabled (<code>bool</code>) _optional_: If false, the button is darkened and cannot be clicked. Default: <code>true</code>
 # visible (<code>unsigned int</code>) _optional_: If false, the button is hidden (not shown). Default: <code>true</code>
 # radius (<code>int</code>) _optional_: The border radius of the button in pixels. You can use <code>CIRCLE</code> for maximum radius . Default: 0 pixels
-# XtextOffset (<code>int</code>) _optional_: Use this if some pixels of text appear outside the button. For example passing 1 means it is moved 1 pixel to right. Default: 0
-# YtextOffset (<code>int</code>) _optional_: Same as above but affects Y position. Default: 0
+# XtextOffset (<code>int</code>) _optional_, _advanced_: Use this if some pixels of text appear outside the button. For example passing 1 means it is moved 1 pixel to right. Default: 0
+# YtextOffset (<code>int</code>) _optional_, _advanced_: Same as above but affects Y position. Default: 0
 
 h2. Returns
 
