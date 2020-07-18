@@ -26,11 +26,11 @@
 ### Labels
 [`addlabel()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addlabel()): Adds a new label
 ##### Modification
-`changeLabelXPos()`: Changes the X position of a label
+[`changeLabelXPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelXPos()): Changes the X position of a label
 
-`changeLabelYPos()`: Changes the Y position of a label
+[`changeLabelYPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelYPos()): Changes the Y position of a label
 
-`changeLabelText()`: Changes the text of a label
+[`changeLabelText()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelText()): Changes the text of a label
 
 `changeLabelTextColor()`: Changes the color of a label
 
