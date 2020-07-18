@@ -24,7 +24,7 @@
 ##### Modification
 [`changeButtonProperty()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeButtonProperty()): Modifies a button
 ### Labels
-`addlabel()`: Adds a new label
+[`addlabel()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addlabel()): Adds a new label
 ##### Modification
 `changeLabelXPos()`: Changes the X position of a label
 
