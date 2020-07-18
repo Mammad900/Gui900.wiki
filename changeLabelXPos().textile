@@ -1,0 +1,46 @@
+h1. <pre><code>changeLabelXPos(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the X position of a label (moves a label to left or right)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the label
+# index (<code>int</code>) : Index of the label relative to it's containing page.
+# value (<code>uint16_t</code>) : The new X position for the label
+
+
+h2. Returns
+
+Nothing
+
+h2. Example
+
+<pre><code>void onNewDeviceDetected(deviceInfo* devI){
+    deviceCount++;
+    changeLabelXPos(PAGE_LIST,PAGE_LIST_STATUS,deviceCount*60+10); //Move the label to right so it is beside the last visible button.
+    changeButtonProperty(PAGE_LIST,deviceCount,VISIBLE,true,false); //Make the button visible (false is used for compiler disambiguation)
+    changeButtonProperty(PAGE_LIST,deviceCount,TEXT,devI->name,false); //Change button text (operator '->' is the same as '.' but is used in pointers)
+}</code></pre>
+
+h4. Output
+
+When a new device is added (onNewDeviceDetected is called), the label is moved to the right and a button is made visible.
+
+h2. Source
+
+<pre><code>
+    void changeLabelXPos(int page, int i, uint16_t val) {
+        if (label_Xpos[page][i] != val) {
+            HCT
+            if (CurrentPage == page){
+                undrawlabel(page, i);
+                label_Xpos[page][i] = val;
+                drawlabel(page, i);
+            }
+            else
+                label_Xpos[page][i] = val;
+        }
+    }</code></pre>
+*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
