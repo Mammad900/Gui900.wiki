@@ -1,0 +1,29 @@
+h1. <pre><code>addlabel(page, X, Y, text, textcolor, font, texSizeX, textSizeY, enabled, visible ) </code></pre>
+
+h2. Summary
+
+Adds a label to the application user interface.
+
+h2. Parameters
+
+# Page (<code>int</code>) : The number of the page which contains the new label
+# X (<code>unsigned int</code>) : The X coordinate of the new label in pixels. You can use CENTER or RIGHT too.
+# Y (<code>unsigned int</code>) : The Y coordinate of the new label in pixels. You can use CENTER or RIGHT too.
+# text (<code>String</code>) : The new label's content
+# textcolor (<code>unsigned int</code>) : A 16-bit number representing the text (foreground) color of the label
+# font (<code>cont GFXfont*</code>) : pointer to an Adafruit GFX font object. Use <code>NULL</code> for classic font, or <code>&<font name></code>
+# textSizeX (<code>byte</code>) _optional_: Text X size to be used in <code>tft.setTextSize()</code>. It causes text to be blocky. If you don't want that, use a bigger font. Default: <code>1</code>
+# textSizeY (<code>byte</code>) _optional_: Text Y size to be used in <code>tft.setTextSize()</code>. Default: <code>1</code>
+# enabled (<code>bool</code>) _optional_: If false, the label is darkened. Default: <code>true</code>
+# visible (<code>unsigned int</code>) _optional_: If false, the label is hidden (not shown). Default: <code>true</code>
+
+h2. Returns
+
+The index of the new label
+
+h2. Examples
+
+<pre><code>
+addButton(PAGE_MAIN,CENTER,0,"Welcome",TFT_WHITE); // A white 'Welcome' in top center of the page with classic font
+addButton(PAGE_MAIN,CENTER,CENTER,"Loading...",TFT_BLACK,&FreeBigFont); // A black 'Loading...' in the middle of the page with a big font
+</code></pre>
