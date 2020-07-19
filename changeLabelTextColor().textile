@@ -7,7 +7,7 @@ Changes the color of a label (e.g. a green label becomes red)
 h2. Parameters
 
 # page (<code>int</code>) : The number of the page which contains the label
-# index (<code>int</code>) : Index of the label relative to it's containing page.
+# index (<code>int</code>) : The index of the label relative to it's containing page.
 # value (<code>uint16_t</code>) : The new color for the label (a 16-bit RGB565 color value)
 
 
