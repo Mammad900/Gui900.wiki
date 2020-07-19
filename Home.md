@@ -34,7 +34,7 @@
 
 [`changeLabelTextColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelTextColor()): Changes the color of a label
 
-`changeLabelFont()`: Changes the font object used when drawing a label
+[`changeLabelFont()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelFont()): Changes the font object used when drawing a label
 
 `changeLabelEnabled()`: Disables or enables a label
 
