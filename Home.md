@@ -32,7 +32,7 @@
 
 [`changeLabelText()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelText()): Changes the text of a label
 
-`changeLabelTextColor()`: Changes the color of a label
+[`changeLabelTextColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelTextColor()): Changes the color of a label
 
 `changeLabelFont()`: Changes the font object used when drawing a label
 
