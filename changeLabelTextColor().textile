@@ -1,0 +1,40 @@
+h1. <pre><code>changeLabelTextColor(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the color of a label (e.g. a green label becomes red)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the label
+# index (<code>int</code>) : Index of the label relative to it's containing page.
+# value (<code>uint16_t</code>) : The new color for the label (a 16-bit RGB565 color value)
+
+
+h2. Returns
+
+Nothing
+
+h2. Example
+
+<pre><code>void displayError(String message){
+   changeLabelText(PAGE_CONNECT, STATUS_LABEL, message);
+   changeLabelTextColor(PAGE_CONNECT, STATUS_LABEL, TFT_RED); // TFT_RED is defined in MCUFRIEND_kbv library, but you should define PAGE_CONNECT and STATUS_LABEL yourself
+}</code></pre>
+
+h4. Output
+
+When displayError is called, the status label will show the message in red.
+
+h2. Source
+
+<pre><code>
+    void changeLabelTextColor(int page, int i, uint16_t val) {
+        if (label_textColor[page][i] != val) {
+            HCT
+            label_textColor[page][i] = val;
+            if (CurrentPage == page)
+                drawlabel(page, i);
+        }
+    }</code></pre>
+*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
