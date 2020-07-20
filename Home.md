@@ -36,11 +36,11 @@
 
 [`changeLabelFont()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelFont()): Changes the font object used when drawing a label
 
-`changeLabelEnabled()`: Disables or enables a label
+[`changeLabelEnabled()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelEnabled()): Disables or enables a label
 
-`changeLabelVisible()`: Shows or hides a label
+[`changeLabelVisible()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelVisible()): Shows or hides a label
 
-`changeLabelTextSize()`: Changes the zoom of a label (makes it jagged)
+[`changeLabelTextSize()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelTextSize()): Changes the zoom of a label (but makes it blocky, because it 'zoom's a raster font)
 ### Check-boxes
 `addcheckBox()`: Adds a new check-box
 
