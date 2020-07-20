@@ -15,7 +15,7 @@ h2. Parameters
 # textSizeX (<code>byte</code>) _optional_: Text X size to be used in <code>tft.setTextSize()</code>. It causes text to be blocky. If you don't want that, use a bigger font. Default: <code>1</code>
 # textSizeY (<code>byte</code>) _optional_: Text Y size to be used in <code>tft.setTextSize()</code>. Default: <code>1</code>
 # enabled (<code>bool</code>) _optional_: If false, the label is darkened. Default: <code>true</code>
-# visible (<code>unsigned int</code>) _optional_: If false, the label is hidden (not shown). Default: <code>true</code>
+# visible (<code>bool</code>) _optional_: If false, the label is hidden (not shown). Default: <code>true</code>
 
 h2. Returns
 
