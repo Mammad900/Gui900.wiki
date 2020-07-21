@@ -26,6 +26,8 @@
 ##### Modification
 [`changeButtonProperty()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeButtonProperty()): Modifies a button
 ### Labels
+[**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Label-properties)
+
 [`addlabel()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addlabel()): Adds a new label
 ##### Modification
 [`changeLabelXPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelXPos()): Changes the X position of a label
@@ -44,6 +46,8 @@
 
 [`changeLabelTextSize()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelTextSize()): Changes the zoom of a label (but makes it blocky, because it 'zoom's a raster font)
 ### Check-boxes
+[**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-properties)
+
 `addcheckBox()`: Adds a new check-box
 
 `checkbox_checked[page][index]`: Indicates whether a check-box is checked
