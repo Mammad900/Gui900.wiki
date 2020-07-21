@@ -48,7 +48,7 @@
 ### Check-boxes
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-properties)
 
-`addcheckBox()`: Adds a new check-box
+[`addcheckBox()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addcheckBox()): Adds a new check-box
 
 `checkbox_checked[page][index]`: Indicates whether a check-box is checked
 ##### Modification
