@@ -1,0 +1,6 @@
+|Question|Answer|
+|-|-|
+|What does this library do?|This library helps you to create an interface for your program. Instead of writing 2000 lines of code, write 500 lines of code.|
+|When I want to compile, I get an error `TFT_WHITE was not declared in this scope`. What am I doing wrong?|You may be using an old version of MCUFRIEND_kbv. Please update it to the latest version. Currently, you cannot use color constants before the library `#include` statement, for example for `page_backcolors`. If the issue persists, please contact me.
+|I get this message when I want to compile: `MCUFRIEND_kbv.h: No such file or directory`. What should I do?|You haven't installed MCUFRIEND_kbv library. Install it using library manager or download it from [here](https://github.com/prenticedavid/MCUFRIEND_kbv)
+|I get this message when I want to use `changeButtonProperty()`: `call of overloaded 'changeButtonProperty(int, int, int, unsigned int)' is ambiguous`|Pass an additional number as an argument to the function, for example `changeButtonProperty(0,0,BACK_COLOR,TFT_RED,0);`. You can use any number instead of the last zero.|
