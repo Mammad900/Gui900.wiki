@@ -1,0 +1,32 @@
+h1. <pre><code>checkbox_checked[page][index]</code></pre>
+
+h2. Summary
+
+Returns true if a check-box is checked.
+
+h2. Parameters
+
+# Page (<code>int</code>) : The number of the page which contains the check-box
+# Index (<code>int</code>) : The index of the check-box relative to the page
+
+h2. Returns
+
+True if the check-box is checked. False if it was unchecked.
+
+h2. Example
+
+<pre><code>
+void loop(){
+    checkPage();
+    if(checkbox_checked[0][0]){ // First
+        digitalWrite(LED_BUILTIN,HIGH);
+    }
+    else{
+        digitalWrite(LED_BUILTIN,LOW);
+    }
+}
+</code></pre>
+
+h4. Output
+
+When the check-box is checked, the built-in LED is on. Else, the LED is off
