@@ -58,6 +58,8 @@
 
 `changeCheckBoxVisible()`: Shows or hides the check-box
 ### Sliders
+[**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties)
+
 `addslider()`: Adds a new slider
 
 `getSliderValue()`: Gets the value of a slider
