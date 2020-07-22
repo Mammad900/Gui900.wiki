@@ -50,7 +50,7 @@
 
 [`addcheckBox()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addcheckBox()): Adds a new check-box
 
-`checkbox_checked[page][index]`: Indicates whether a check-box is checked
+[`checkbox_checked[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkbox_checked): Indicates whether a check-box is checked
 ##### Modification
 `changeCheckBoxChecked()`: Checks or unchecks the check-box
 
