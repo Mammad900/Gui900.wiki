@@ -1,0 +1,58 @@
+h1. <pre><code>changeCheckBoxChecked(page, index, value)</code></pre>
+
+h2. Summary
+
+Checks or unchecks a check-box.
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>bool</code>) : If true, the check-box will have a tick; if false, it wont have a tick.
+
+
+h2. Returns
+
+Nothing
+
+h2. Example
+
+<pre><code>
+void remoteControlRecieved(int code){
+    if(code==CODE_ENERGY_SAVING_ON){
+        changeCheckBoxChecked(PAGE_SETTINGS,ENERGY_SAVING_ENABLE,true);
+        energySaverOn();
+    }
+    if(code==CODE_ENERGY_SAVING_OFF){
+        changeCheckBoxChecked(PAGE_SETTINGS,ENERGY_SAVING_ENABLE,false);
+        energySaverOff();
+    }
+}
+</code></pre>
+
+h4. Output
+
+When a button related to energy saving is pressed on the remote control, the check-box is synced with the settings.
+
+h2. Source
+
+<pre><code>
+    void changeCheckBoxChecked(int page,int i,bool val){
+        if (checkbox_checked[page][i] != val) {
+            HCT
+            checkbox_checked[page][i] = val;
+            if (CurrentPage == page){
+                uint16_t X           = checkbox_Xpos      [CurrentPage][i]; // X
+                uint16_t Y           = checkbox_Ypos      [CurrentPage][i]; // Y
+                uint16_t size        = checkbox_size      [CurrentPage][i]; // Get height
+                bool checked         = checkbox_checked   [CurrentPage][i];
+                uint16_t checkColor  = checkbox_checkColor[CurrentPage][i];
+                uint16_t boxColor    = checkbox_boxColor  [CurrentPage][i];
+                // Draw the check mark
+                int Third=size/3;
+                tft.drawLine(X+2    ,Y+(Third*2),X+Third ,Y+size-2,(checked)?checkColor:boxColor);
+                tft.drawLine(X+Third,Y+size-2   ,X+size-2,Y+1     ,(checked)?checkColor:boxColor);
+            }
+        }
+    }</code></pre>
+*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
