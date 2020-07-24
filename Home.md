@@ -52,11 +52,11 @@
 
 [`checkbox_checked[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkbox_checked): Indicates whether a check-box is checked
 ##### Modification
-`changeCheckBoxChecked()`: Checks or unchecks the check-box
+[`changeCheckBoxChecked()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxChecked()): Checks or unchecks the check-box
 
-`changeCheckBoxEnabled()`: Enables or disables the check-box
+[`changeCheckBoxEnabled()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxEnabled()): Enables or disables the check-box
 
-`changeCheckBoxVisible()`: Shows or hides the check-box
+[`changeCheckBoxVisible()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxVisible()): Shows or hides the check-box
 ### Sliders
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties)
 
