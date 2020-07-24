@@ -1,0 +1,35 @@
+h1. <pre><code>changeCheckBoxVisible(page, index, value)</code></pre>
+
+h2. Summary
+
+Hides or shows a check-box.
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>bool</code>) : If true, the check-box will become visible; if false, it will become hidden.
+
+
+h2. Returns
+
+Nothing
+
+h2. Source
+
+<pre><code>
+    void changeCheckBoxVisible(int page,int i,bool val){
+        if (checkbox_visible[page][i] != val) {
+            HCT
+            checkbox_visible[page][i] = val;
+            if (CurrentPage == page){
+                if(val){
+                    drawCheckBox(page,i);
+                }
+                else{
+                    undrawCheckBox(page,i);
+                }
+            }
+        }
+    }</code></pre>
+*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
