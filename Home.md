@@ -97,4 +97,4 @@
 
 [`dim()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/dim()): Dims an rgb565 color
 
-`Reset()`: Soft-resets the Arduino board
+`Reset()`: Software-resets the Arduino board. Has no parameters and returns nothing
