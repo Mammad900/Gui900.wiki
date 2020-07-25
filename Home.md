@@ -60,7 +60,7 @@
 ### Sliders
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties)
 
-`addslider()`: Adds a new slider
+[`addslider()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addslider()): Adds a new slider
 
 `getSliderValue()`: Gets the value of a slider
 ## Other functions
