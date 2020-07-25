@@ -62,7 +62,7 @@
 
 [`addslider()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addslider()): Adds a new slider
 
-`getSliderValue()`: Gets the value of a slider
+[`getSliderValue()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/getSliderValue()): Gets the value of a slider
 ## Other functions
 `Centre()`: Calculates the required position to center-align an object
 
