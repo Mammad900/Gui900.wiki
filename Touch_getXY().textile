@@ -1,0 +1,30 @@
+h1. <pre><code>Touch_getXY()</code></pre>
+
+h2. Summary
+
+Reads touch screen data (it is a touch screen 'driver').
+Updates pixel_x, pixel_y, and pixel_z values.
+pixel_x and pixel_y contain the position of the touched area.
+pixel_z contains the pressure. Pressure of ~800 means a slight touch and a pressure of 50 means a hard touch.
+
+h2. Parameters
+
+None
+
+h2. Returns
+
+If TFT screen is being touched, returns true. Else, returns false.
+h2. Example
+
+<pre><code>
+void loop(){
+    if(Touch_getXY()){
+        int radius = map(pixel_z, 800, 50, 1, 10);
+        tft.drawCircle(pixel_x,pixel_y,radius,TFT_WHITE);
+    }
+}
+</code></pre>
+
+h4. Output
+
+Turns your hand into a marker.
