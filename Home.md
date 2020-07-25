@@ -64,7 +64,7 @@
 
 [`getSliderValue()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/getSliderValue()): Gets the value of a slider
 ## Other functions
-`Centre()`: Calculates the required position to center-align an object
+[`Centre()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Centre()): Calculates the required position to center-align an object
 
 `calculateListY`: Calculates the Y position of a button in a list of buttons
 
