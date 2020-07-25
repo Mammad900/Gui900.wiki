@@ -95,6 +95,6 @@
 
 [`Touch_getXY()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Touch_getXY()): Reads touch
 
-`dim()`: Dims an rgb565 color
+[`dim()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/dim()): Dims an rgb565 color
 
 `Reset()`: Soft-resets the Arduino board
