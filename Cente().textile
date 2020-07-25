@@ -34,3 +34,12 @@ h3. Monospace text example
 <pre><code>
 int X = Centre(strlen(str));
 </code></pre>
+
+h2. Source
+
+<pre><code>int Centre(int Length, int wid = AUTO, int Left = 0, int CHwid = 6) {
+  if (wid == AUTO)
+    wid = tft.width();
+  return ((wid / 2) - (Length * CHwid / 2)) + Left;
+}
+</code></pre>
