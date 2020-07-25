@@ -95,4 +95,6 @@
 
 `Touch_getXY()`: Reads touch
 
+`dim()`: Dims an rgb565 color
+
 `Reset()`: Soft-resets the Arduino board
