@@ -30,4 +30,4 @@ See "this":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-p
 
 h2. Returns
 
-The index of the new label
+The index of the new check-box
