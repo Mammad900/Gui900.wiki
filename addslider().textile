@@ -1,0 +1,28 @@
+h1. <pre><code>addslider(page, X, Y, width, height, AreaHeight, value, min, max, ColorLeft, colorRight, colorBorder, colorThumb, thumbWidth, enabled, visible) </code></pre>
+
+h2. Summary
+
+Adds a slider to the application user interface.
+
+h2. Parameters
+
+# Page (<code>int</code>) : The number of the page which contains the new slider
+# X (<code>unsigned int</code>) : The X position of the new slider in pixels.
+# Y (<code>unsigned int</code>) : The Y position of the new slider in pixels.
+# width (<code>unsigned int</code>) _optional_: The new slider's width. Default: an auto value with which the slider is aligned to center ( _screen height_ - ( _X position_ * 2 ) )
+# height (<code>unsigned int</code>) _optional_: The new slider's height (thickness). Default: 10
+# AreaHeight (<code>unsigned int</code>) _optional_: Another version of height used for touch. Default: _height_ * 3
+# value (<code>int</code>) _optional_: The new slider's default value. Default: 0
+# min (<code>int</code>) _optional_: The new slider's minimum acceptable value. Default: 0
+# max (<code>int</code>) _optional_: The new slider's maximum acceptable value. Default: _width_ - _thumb width_
+# ColorLeft (<code>uint16_t</code>) _optional_: "See this":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#left-color Default: black
+# colorRight (<code>uint16_t</code>) _optional_: "See this":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#right-color Default: black
+# colorBorder (<code>uint16_t</code>) _optional_: "See this":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#border-color Default: white
+# colorThumb (<code>uint16_t</code>) _optional_: "See this":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#thumb-color Default: white
+# thumbWidth (<code>unsigned int</code>) _optional_: The new slider's thumb (indicator) width in pixels. Default: 7
+# enabled (<code>bool</code>) _optional_: If false, the slider is darkened and cannot be changed. Default: <code>true</code>
+# visible (<code>bool</code>) _optional_: If false, the slider is hidden (not shown). Default: <code>true</code>
+
+h2. Returns
+
+The index of the new slider
