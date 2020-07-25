@@ -1,35 +1,50 @@
 # Features
+
 * Support for multi-page programs
 * Support for button, label, check-box and slider
 * Ability to include another sketch in the program
 * Flexibility
 * Automatic font size for buttons
 * Screen time-out
+
 # Installation
+
 1. Reference the library file (library.ino) in your project (e.g. `#include "library.ino"`)
-2. Copy the contents of config.ino to your sketch **(BEFORE THE `#include` STATEMENT)** 
+2. Copy the contents of config.ino to your sketch **(BEFORE THE `#include` STATEMENT)**
 3. Adjust the constants specific to your project.
+
 # Reference
-## Main 
+
+## Main
+
 [`start()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/start()): Inits the TFT screen and draws page 0
 
 [`navigatePage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/navigatePage()): Used to navigate between pages
 
 [`checkPage()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkPage()): Call regularly to make your application responsible to touches
+
 ## Elements
+
 ### Buttons
+
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Button-properties)
 
 [`addbutton()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addbutton()): Adds a new button
 
 [`button_pressed[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/button_pressed): Indicates whether a button is pressed
-##### Modification
+
+#### Modification
+
 [`changeButtonProperty()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeButtonProperty()): Modifies a button
+
 ### Labels
+
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Label-properties)
 
 [`addlabel()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addlabel()): Adds a new label
-##### Modification
+
+#### Modification
+
 [`changeLabelXPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelXPos()): Changes the X position of a label
 
 [`changeLabelYPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelYPos()): Changes the Y position of a label
@@ -45,25 +60,33 @@
 [`changeLabelVisible()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelVisible()): Shows or hides a label
 
 [`changeLabelTextSize()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeLabelTextSize()): Changes the zoom of a label (but makes it blocky, because it 'zoom's a raster font)
+
 ### Check-boxes
+
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-properties)
 
 [`addcheckBox()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addcheckBox()): Adds a new check-box
 
 [`checkbox_checked[page][index]`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/checkbox_checked): Indicates whether a check-box is checked
-##### Modification
+
+#### Modification
+
 [`changeCheckBoxChecked()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxChecked()): Checks or unchecks the check-box
 
 [`changeCheckBoxEnabled()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxEnabled()): Enables or disables the check-box
 
 [`changeCheckBoxVisible()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxVisible()): Shows or hides the check-box
+
 ### Sliders
+
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties)
 
 [`addslider()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addslider()): Adds a new slider
 
 [`getSliderValue()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/getSliderValue()): Gets the value of a slider
+
 ## Other functions
+
 [`Centre()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Centre()): Calculates the required position to center-align an object
 
 `calculateListY()`: Calculates the Y position of a button in a list of buttons
