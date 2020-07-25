@@ -66,7 +66,7 @@
 ## Other functions
 [`Centre()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Centre()): Calculates the required position to center-align an object
 
-`calculateListY`: Calculates the Y position of a button in a list of buttons
+`calculateListY()`: Calculates the Y position of a button in a list of buttons
 
 `inRegion()`: Returns true if the given coordinate is inside a given range
 
