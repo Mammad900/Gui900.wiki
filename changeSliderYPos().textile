@@ -1,0 +1,15 @@
+h1. <pre><code>changeSliderYPos( page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the Y position of a slider (moves it to top or bottom)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page that contains the new slider
+# index (<code>int</code>) : The index of the slider relative to it's page
+# value (<code>uint16_t</code>) : The new Y position in pixels
+
+h2. Returns
+
+Nothing
