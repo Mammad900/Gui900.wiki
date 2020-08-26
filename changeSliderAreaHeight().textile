@@ -1,0 +1,15 @@
+h1. <pre><code>changeSliderAreaHeight( page, index, value)</code></pre>
+
+h2. Summary
+
+Changes a slider's touch area height (a height version used for touch)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page that contains the new slider
+# index (<code>int</code>) : The index of the slider relative to it's page
+# value (<code>uint16_t</code>) : The new area height in pixels
+
+h2. Returns
+
+Nothing

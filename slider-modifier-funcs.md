@@ -4,7 +4,7 @@
 [`changeSliderYPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderYPos()): Moves a slider to top or bottom  
 [`changeSliderWidth()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderWidth()): Makes a slider longer or shorter  
 [`changeSliderHeight()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderHeight()): Makes a slider thicker or thinner  
-`changeSliderAreaHeight()`: Changes a slider's [touch area height](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#area-height)  
+[`changeSliderAreaHeight()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderAreaHeight()): Changes a slider's [touch area height](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#area-height)  
 
 ## Value & range
 
