@@ -1,4 +1,4 @@
-h1. <pre><code>changeSliderXPos( page, index, value)</code></pre>
+h1. <pre><code>changeSliderWidth( page, index, value)</code></pre>
 
 h2. Summary
 
