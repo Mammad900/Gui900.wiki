@@ -2,7 +2,7 @@ h1. <pre><code>changeSliderWidth( page, index, value)</code></pre>
 
 h2. Summary
 
-Changes the width of a slider (makes it linger or shorter)
+Changes the width of a slider (makes it longer or shorter)
 
 h2. Parameters
 
