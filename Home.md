@@ -1,7 +1,7 @@
 # Features
 
 * **Support for multi-page programs**  
-  You can add as many as 32767 pages in AVR boards and 2147483647 pages in 32-bit ARM boards (if you have enough RAM) 
+  You can add as many as 32767 pages
 * **Support for button, label, check-box and slider**
 * **Ability to include another sketch in the program (experimental)**  
   Just paste the code of the second sketch, rename the functions and variables to avoid conflicts, and call `runsketch(setup,loop)`
@@ -93,6 +93,10 @@
 [`addslider()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addslider()): Adds a new slider
 
 [`getSliderValue()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/getSliderValue()): Gets the value of a slider
+
+#### Modification
+
+These functions have [their specific page](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/slider-modifier-funcs) as they are a lot.
 
 ## Other functions
 
