@@ -1,23 +1,44 @@
 
 ## X position  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/X%20position.jpg)
+
+   ![A button with high X position is more to the right](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/X%20position.jpg)
+
 ## Y position  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Y%20position.jpg)
+
+   ![A button with high Y position is more to the botttom](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Y%20position.jpg)
+
 ## Width  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Width.jpg)
+
+   ![A button with more width is wider](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Width.jpg)
+
 ## Height  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Height.jpg)
+
+   ![A button with more height is higher](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Height.jpg)
+
 ## Text  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Text.jpg)
+
+   ![Text is what is shown in the button](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Text.jpg)
+
 ## Text color  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Text%20color.jpg)
+
+   ![Text is displayed with this color](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Text%20color.jpg)
+
 ## Background color  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Background%20color.jpg)
+
+   ![Button is filled with this color](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Background%20color.jpg)
+
 ## Border color  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Border%20color.jpg)
+
+   ![A rectangle with this color is drawn around the button](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Border%20color.jpg)
+
 ## Enabled  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Enabled.jpg)
+
+   ![If false, the button is darkened and cannot be clicked](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Enabled.jpg)
+
 ## Visible  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Visible.jpg) (There is a second button which is invisible)
+
+   ![If false, the button is invisible](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Visible.jpg) (There is a second button which is invisible)
+
 ## Radius  
-   ![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Radius.jpg)
+
+   ![A button with more radius is rounder](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button-properties/Radius.jpg)
