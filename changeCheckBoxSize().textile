@@ -1,0 +1,15 @@
+h1. <pre><code>changeCheckBoxSize(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the size of a check-box (makes it bigger or smaller)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>uint16_t</code>) : The new size, either <code>SIZE9PT18PX</code>, <code>SIZE12PT28PX</code>, <code>SIZE18PT42PX</code> or <code>SIZE24PT56PX</code>
+
+h2. Returns
+
+Nothing
