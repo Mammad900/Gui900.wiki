@@ -13,7 +13,7 @@ h2. Parameters
 
 h2. Returns
 
-Nothing
+The constrained minimum (if it was)
 
 
 h2. Notes

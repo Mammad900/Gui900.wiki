@@ -13,7 +13,7 @@ h2. Parameters
 
 h2. Returns
 
-Nothing
+The constrained maximum (if it is)
 
 
 h2. Notes
