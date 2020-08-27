@@ -96,7 +96,7 @@
 
 #### Modification
 
-These functions have [their specific page](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/slider-modifier-funcs) as they are a lot.
+These functions have [their specific page](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-modifier-functions) as they are a lot.
 
 ## Other functions
 
