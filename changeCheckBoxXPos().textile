@@ -1,0 +1,15 @@
+h1. <pre><code>changeCheckBoxXPos(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the X position of a check-box (moves it to right or left)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>uint16_t</code>) : The new X position in pixels
+
+h2. Returns
+
+Nothing

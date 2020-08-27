@@ -1,0 +1,15 @@
+h1. <pre><code>changeCheckBoxText(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the text shown beside a check-box
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>String</code>) : The new text
+
+h2. Returns
+
+Nothing

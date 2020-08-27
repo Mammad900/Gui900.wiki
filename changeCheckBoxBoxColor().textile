@@ -1,0 +1,15 @@
+h1. <pre><code>changeCheckBoxBoxColor(page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the "box color":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-properties#box-background-color of a check-box
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page which contains the check-box
+# index (<code>int</code>) : Index of the check-box relative to it's containing page.
+# value (<code>uint16_t</code>) : The new color in RGB565 format
+
+h2. Returns
+
+Nothing
