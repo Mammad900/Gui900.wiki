@@ -1,0 +1,15 @@
+h1. <pre><code>changeSliderVisible( page, index, value)</code></pre>
+
+h2. Summary
+
+Hides or shows a slider
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page that contains the new slider
+# index (<code>int</code>) : The index of the slider relative to it's page
+# value (<code>bool</code>) : If true, it becomes visible. If false, it becomes hidden.
+
+h2. Returns
+
+Nothing

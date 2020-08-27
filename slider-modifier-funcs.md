@@ -27,4 +27,4 @@
 ## Behavior
 
 [`changeSliderEnabled()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderEnabled()): Enables or disables a slider  
-`changeSliderVisible()`: Hides or shows a slider
+[`changeSliderVisible()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderVisible()): Hides or shows a slider
