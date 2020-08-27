@@ -80,6 +80,21 @@
 
 #### Modification
 
+[`changeCheckBoxXPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderXPos()): Moves a check-box to left or right
+
+[`changeCheckBoxYPos()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxYPos()): Moves a check-box to up or down
+
+[`changeCheckBoxText()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxText()): Changes the text shown beside the check-box
+
+[`changeCheckBoxSize()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxSize()): Makes a check-box bigger or smaller
+
+[`changeCheckBoxCheckColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxCheckColor()): Changes the tick color of a check-box
+
+[`changeCheckBoxTextColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxTextColor()): Changes the text color of a check-box
+
+[`changeCheckBoxBoxColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxBoxColor()): Changes the box background color of a check-box
+[`changeCheckBoxBoxBorderColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxBoxBorderColor()): Changes the box border color of a check-box
+
 [`changeCheckBoxChecked()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxChecked()): Checks or unchecks the check-box
 
 [`changeCheckBoxEnabled()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeCheckBoxEnabled()): Enables or disables the check-box
