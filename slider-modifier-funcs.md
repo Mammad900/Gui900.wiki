@@ -19,7 +19,7 @@
 [`changeSliderThumbColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderThumbColor()): Changes the color of the thumb  
 [`changeSliderBorderColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderBorderColor()): Changes the color of the border  
 
-`changeSliderBackgroundColor()`: Changes both left color and right color simultaneously  
+[`changeSliderBackgroundColor()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderBackgroundColor()): Changes both left color and right color simultaneously  
 `changeSliderForegroundColor()`: Changes both thumb color and border color simultaneously  
 
 ## Behavior
