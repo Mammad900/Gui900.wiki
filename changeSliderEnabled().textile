@@ -1,0 +1,15 @@
+h1. <pre><code>changeSliderEnabled( page, index, value)</code></pre>
+
+h2. Summary
+
+Enables or disables a slider
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page that contains the new slider
+# index (<code>int</code>) : The index of the slider relative to it's page
+# value (<code>bool</code>) : If true, it becomes enabled. If false, it becomes disabled
+
+h2. Returns
+
+Nothing
