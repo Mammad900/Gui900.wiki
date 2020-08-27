@@ -9,8 +9,8 @@
 ## Value & range
 
 [`changeSliderValue()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderValue()): Changes a slider's value  
-`changeSliderMinimum()`: Changes a slider's minimum acceptable value  
-`changeSliderMaximum()`: Changes a slider's maximum acceptable value
+[`changeSliderMinimum()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderMinimum()): Changes a slider's minimum acceptable value  
+[`changeSliderMaximum()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeSliderMaximum()): Changes a slider's maximum acceptable value
 
 ## Appearance
 
