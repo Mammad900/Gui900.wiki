@@ -8,8 +8,8 @@ h2. Parameters
 
 # page (<code>int</code>) : The number of the page which contains the slider
 # page (<code>int</code>) : The index of the button relative to it's container page
-# min (<code>int</code>) : The value given in <code>addslider()</code> as minimum
-# max (<code>int</code>) : The value given in <code>addslider()</code> as maximum
+# min (<code>int</code>) _optional_ _deprecated_: The value given in <code>addslider()</code> as minimum
+# max (<code>int</code>) _optional_ _deprecated_: The value given in <code>addslider()</code> as maximum
 
 h2. Returns
 
