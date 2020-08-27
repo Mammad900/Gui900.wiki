@@ -1,0 +1,15 @@
+h1. <pre><code>changeSliderThumbWidth( page, index, value)</code></pre>
+
+h2. Summary
+
+Changes the "thumb width":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#thumb-width of a slider (makes it's thumb bigger or smaller)
+
+h2. Parameters
+
+# page (<code>int</code>) : The number of the page that contains the new slider
+# index (<code>int</code>) : The index of the slider relative to it's page
+# value (<code>uint16_t</code>) : The new width in pixels
+
+h2. Returns
+
+Nothing
