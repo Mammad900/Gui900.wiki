@@ -1,28 +1,30 @@
-h1. <pre><code>dim(color)</code></pre>
+# <pre>dim(color)</pre>
 
-h2. Summary
+## Summary
 
 Dims an RGB565 color
 
-h2. Parameters
+## Parameters
 
-# color (<code>uint16_t</code>) : The color to dim
+1. color (`uint16_t`) : The color to dim
 
-h2. Returns
+## Returns
 
 A new color with half r,g,b values.
 
-h2. Examples
+## Examples
 
-<pre><code>
+```c++
 dim(TFT_GREEN) // Returns dark green
-</code></pre>
+```
 
-h2. Source
+## Source
 
-<pre><code>uint16_t dim(uint16_t color){ 
+```c++
+uint16_t dim(uint16_t color){ 
       int R = ((color & 0xF800) >> 9);  // Get half of Red
       int G = ((color & 0x7E0) >> 4);   // Get half of green
       int B = ((color & 0x1F) << 2);    // Get half of blue
       return tft.color565(R, G, B); //Re-assemble the color
-}</code></pre>
+}
+```
