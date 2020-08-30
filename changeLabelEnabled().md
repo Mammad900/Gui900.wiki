@@ -1,23 +1,22 @@
-h1. <pre><code>changeLabelEnabled(page, index, value)</code></pre>
+# <pre>changeLabelEnabled(page, index, value)</pre>
 
-h2. Summary
+## Summary
 
-Enables or disables a label.
+Enables or disables a label
 
-h2. Parameters
+## Parameters
 
-# page (<code>int</code>) : The number of the page which contains the label
-# index (<code>int</code>) : Index of the label relative to it's containing page.
-# value (<code>bool</code>) : If true, the label will become enabled; if false, the label will become disabled.
+1. Page (`int`) : The number of the page which contains the label
+2. Index (`int`) : Index of the label relative to it's containing page.
+3. Value (`bool`) : If true, the label will become enabled; if false, the label will become disabled.
 
-
-h2. Returns
+## Returns
 
 Nothing
 
-h2. Example
+## Example
 
-<pre><code>#define PAGE_FIRST 0
+```c++
 void setup(){
     Serial.begin(9600);
     delay(1000); // Give time for serial communication to start.
@@ -39,21 +38,24 @@ void loop(){
         float cubeRoot = cbrt(number); // Calculate cube root
         changeLabelText(PAGE_MAIN,resultLabel,String(cubeRoot));
     }
-}</code></pre>
+}
+```
 
-h4. Output
+### Output
 
 In startup, the labels are disabled and a message is shown until serial monitor is opened. Then displays the cube root of any number entered in serial monitor.
 
-h2. Source
+## Source
 
-<pre><code>
-    void changeLabelEnabled(int page, int i, bool val) {
-        if (label_enabled[page][i] != val) {
-            HCT
-            label_enabled[page][i] = val;
-            if (CurrentPage == page)
-                drawlabel(page, i);
-        }
-    }</code></pre>
-*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
+```c++
+void changeLabelEnabled(int page, int i, bool val) {
+    if (label_enabled[page][i] != val) {
+        HCT
+        label_enabled[page][i] = val;
+        if (CurrentPage == page)
+            drawlabel(page, i);
+    }
+}
+```
+
+**Note: `HCT` is a macro for making the rest of the library aware that something has changed.**
