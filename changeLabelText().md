@@ -42,4 +42,5 @@ void changeLabelText(int page, int i, String val) {
     }
 }
 ```
-**Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.**
+
+**Note: `HCT` is a macro for making the rest of the library aware that something has changed.**
