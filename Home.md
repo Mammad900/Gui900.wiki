@@ -115,6 +115,8 @@ These functions have [their specific page](https://github.com/Mammad900/Arduino-
 
 ## Other functions
 
+[`changeBrightness()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/changeBrightness()): Dims or brightens the screen
+
 [`Centre()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Centre()): Calculates the required position to center-align an object
 
 [`calculateListY()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/calculateListY()): Calculates the Y position of a button in a list of buttons
