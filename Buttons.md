@@ -4,7 +4,7 @@ They can do some code if they are clicked, either repeatedly or once.
 
 They do not need to have a background (background is actually removed by setting it's color to the same as page background color) and do not need to have text. (by setting it's value to `""`).
 
-Buttons can be dynamically modified using [modifier functions](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#modification). You do not check for changes, They will not do anything if new property value is the same as the old one.
+Buttons can be dynamically modified using [modifier functions](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#modification). You do not need to check for changes, They will not do anything if new property value is the same as the old one.
 
 Using some tricks, they can also become toggle buttons! Look at this example:
 
