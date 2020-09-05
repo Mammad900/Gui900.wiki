@@ -32,7 +32,7 @@
 
 ## Elements
 
-### Buttons
+### [Buttons](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Buttons)
 
 [**Properties**](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Button-properties)
 
