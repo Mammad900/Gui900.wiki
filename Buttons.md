@@ -1,5 +1,7 @@
 The buttons are clickable [rounded] squares with text in the middle of them and are the most common elements.
 
+![](https://github.com/Mammad900/Arduino-TFT-GUI-library/raw/master/extras/button.jpg)
+
 They can do some code if they are clicked, either repeatedly or once.
 
 They do not need to have a background (background is actually removed by setting it's color to the same as page background color) and do not need to have text. (by setting it's value to `""`).
