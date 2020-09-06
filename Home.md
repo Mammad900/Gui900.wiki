@@ -2,7 +2,7 @@
 
 * **Support for multi-page programs**  
   You can add as many as 32767 pages
-* **Support for button, label, check-box and slider**
+* **Support for button, label, check-box, slider and radio-button**
 * **Ability to include another sketch in the program (experimental)**  
   Just paste the code of the second sketch, rename the functions and variables to avoid conflicts, and call `runsketch(setup,loop)`
 * **Flexibility**  
