@@ -32,3 +32,14 @@ Adds a radio-button to the application user interface.
 ## Returns
 
 The index of the new radio-button
+
+## Notes
+
+If you give `true` for `checked` and there is already a selected radio-button with the same group as the new one, it will no longer be selected. See this example:
+
+```c++
+int radio_one = addradioButton(0, 10, 10, "One", 0 /*Group 0*/, SIZE12PT28PX, true /*checked*/);
+int radio_two = addradioButton(0, 10, 10, "Two", 0 /*Group 0*/, SIZE12PT28PX, true /*checked*/); // it's group-mate, radio_one was checked, and two radio-buttons with the same group cannot be checked simultaneously.
+
+radioButton_checked[0][radio_one] // false
+```
