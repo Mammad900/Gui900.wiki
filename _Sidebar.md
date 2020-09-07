@@ -6,3 +6,4 @@
 * [Labels](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#labels)
 * [Check-boxes](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#check-boxes)
 * [Sliders](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#sliders)
+* [Radio-buttons](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki#radio-buttons)
