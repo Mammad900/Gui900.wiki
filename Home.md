@@ -94,7 +94,7 @@ These functions have [their specific page](https://github.com/Mammad900/Arduino-
 
 ### Radio-buttons
 
-`addradioButton()`: Adds a new radio-button  
+[`addradioButton()`](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/addradioButton()): Adds a new radio-button  
 `radioButton_checked[page][index]`: Indicates whether a radio-button is selected
 
 ## Other functions
