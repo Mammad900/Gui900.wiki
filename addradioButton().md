@@ -27,7 +27,7 @@ Adds a radio-button to the application user interface.
 * `SIZE18PT42PX` or `42`: 18pt (`FreeSans18pt7b`) text and 42px box
 * `SIZE24PT56PX` or `42`: 24pt (`FreeSans24pt7b`) text and 56px box
 
-<!-- See [this](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/radio-button-properties#size) -->
+<!-- See [this](https://github.com/Mammad900/Gui900/wiki/radio-button-properties#size) -->
 
 ## Returns
 

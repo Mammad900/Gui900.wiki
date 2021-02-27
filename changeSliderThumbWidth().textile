@@ -2,7 +2,7 @@ h1. <pre><code>changeSliderThumbWidth( page, index, value)</code></pre>
 
 h2. Summary
 
-Changes the "thumb width":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#thumb-width of a slider (makes it's thumb bigger or smaller)
+Changes the "thumb width":https://github.com/Mammad900/Gui900/wiki/Slider-properties#thumb-width of a slider (makes it's thumb bigger or smaller)
 
 h2. Parameters
 

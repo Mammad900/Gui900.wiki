@@ -2,7 +2,7 @@ h1. <pre><code>changeSliderThumbColor( page, index, value)</code></pre>
 
 h2. Summary
 
-Changes the "thumb color":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#thumb-color of a slider
+Changes the "thumb color":https://github.com/Mammad900/Gui900/wiki/Slider-properties#thumb-color of a slider
 
 h2. Parameters
 

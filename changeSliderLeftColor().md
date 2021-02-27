@@ -2,7 +2,7 @@
 
 ## Summary
 
-Changes the [left color](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#left-color) of a slider
+Changes the [left color](https://github.com/Mammad900/Gui900/wiki/Slider-properties#left-color) of a slider
 
 ## Parameters
 

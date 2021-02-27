@@ -2,7 +2,7 @@ h1. <pre><code>changeSliderRightColor( page, index, value)</code></pre>
 
 h2. Summary
 
-Changes the "right color":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#right-color of a slider
+Changes the "right color":https://github.com/Mammad900/Gui900/wiki/Slider-properties#right-color of a slider
 
 h2. Parameters
 

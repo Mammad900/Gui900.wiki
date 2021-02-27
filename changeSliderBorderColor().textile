@@ -2,7 +2,7 @@ h1. <pre><code>changeSliderBorderColor( page, index, value)</code></pre>
 
 h2. Summary
 
-Changes the "border color":https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#border-color of a slider
+Changes the "border color":https://github.com/Mammad900/Gui900/wiki/Slider-properties#border-color of a slider
 
 h2. Parameters
 

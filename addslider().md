@@ -15,10 +15,10 @@ Adds a slider to the application user interface.
 7. value (`int`) *optional*: The new slider’s default value. Default: 0
 8. min (`int`) *optional*: The new slider’s minimum acceptable value. Default: 0
 9. max (`int`) *optional*: The new slider’s maximum acceptable value. Default: *width* - *thumb width*
-10. ColorLeft (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#left-color) Default: black
-11. colorRight (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#right-color) Default: black
-12. colorBorder (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#border-color) Default: white
-13. colorThumb (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Slider-properties#thumb-color) Default: white
+10. ColorLeft (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Gui900/wiki/Slider-properties#left-color) Default: black
+11. colorRight (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Gui900/wiki/Slider-properties#right-color) Default: black
+12. colorBorder (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Gui900/wiki/Slider-properties#border-color) Default: white
+13. colorThumb (`uint16_t`) *optional*: [See this](https://github.com/Mammad900/Gui900/wiki/Slider-properties#thumb-color) Default: white
 14. thumbWidth (`unsigned int`) *optional*: The new slider’s thumb (indicator) width in pixels. Default: 7
 15. enabled (`bool`) *optional*: If false, the slider is darkened and cannot be changed. Default: `true`
 16. visible (`bool`) *optional*: If false, the slider is hidden (not shown). Default: `true`

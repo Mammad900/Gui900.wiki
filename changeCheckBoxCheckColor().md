@@ -2,7 +2,7 @@
 
 ## Summary
 
-Changes the [check color](https://github.com/Mammad900/Arduino-TFT-GUI-library/wiki/Check-box-properties#tick-color) of a check-box
+Changes the [check color](https://github.com/Mammad900/Gui900/wiki/Check-box-properties#tick-color) of a check-box
 
 ## Parameters
 
