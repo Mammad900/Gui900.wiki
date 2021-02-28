@@ -97,6 +97,10 @@ These functions have [their specific page](https://github.com/Mammad900/Gui900/w
 [`addradioButton()`](https://github.com/Mammad900/Gui900/wiki/addradioButton()): Adds a new radio-button  
 [`radioButton_checked[page][index]`](https://github.com/Mammad900/Gui900/wiki/radioButton_checked): Indicates whether a radio-button is selected
 
+#### Modification
+
+[`selectRadioButton()`](https://github.com/Mammad900/Gui900/wiki/selectRadioButton()): Selects a radio button, as if it was clicked.
+
 ## Other functions
 
 [`changeBrightness()`](https://github.com/Mammad900/Gui900/wiki/changeBrightness()): Dims or brightens the screen  
