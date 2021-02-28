@@ -95,7 +95,7 @@ These functions have [their specific page](https://github.com/Mammad900/Gui900/w
 ### Radio-buttons
 
 [`addradioButton()`](https://github.com/Mammad900/Gui900/wiki/addradioButton()): Adds a new radio-button  
-`radioButton_checked[page][index]`: Indicates whether a radio-button is selected
+[`radioButton_checked[page][index]`](https://github.com/Mammad900/Gui900/wiki/radioButton_checked): Indicates whether a radio-button is selected
 
 ## Other functions
 
