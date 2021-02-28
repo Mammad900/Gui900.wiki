@@ -1,36 +1,37 @@
-h1. <pre><code>changeLabelXPos(page, index, value)</code></pre>
+# <pre>changeLabelXPos(page, index, value)</pre>
 
-h2. Summary
+## Summary
 
 Changes the X position of a label (moves a label to left or right)
 
-h2. Parameters
+## Parameters
 
-# page (<code>int</code>) : The number of the page which contains the label
-# index (<code>int</code>) : Index of the label relative to it's containing page.
-# value (<code>uint16_t</code>) : The new X position for the label
+1. page (`int`) : The number of the page which contains the label
+2. index (`int`) : Index of the label relative to it's containing page.
+3. value (`uint16_t`) : The new X position for the label
 
-
-h2. Returns
+## Returns
 
 Nothing
 
-h2. Example
+## Example
 
-<pre><code>void onNewDeviceDetected(deviceInfo* devI){
+```cpp
+void onNewDeviceDetected(deviceInfo* devI){
     deviceCount++;
     changeLabelXPos(PAGE_LIST,PAGE_LIST_STATUS,deviceCount*60+10); //Move the label to right so it is beside the last visible button.
     changeButtonProperty(PAGE_LIST,deviceCount,VISIBLE,true,false); //Make the button visible (false is used for compiler disambiguation)
     changeButtonProperty(PAGE_LIST,deviceCount,TEXT,devI->name,false); //Change button text (operator '->' is the same as '.' but is used in pointers)
-}</code></pre>
+}
+```
 
-h4. Output
+### Output
 
 When a new device is added (onNewDeviceDetected is called), the label is moved to the right and a button is made visible.
 
-h2. Source
+## Source
 
-<pre><code>
+```cpp
     void changeLabelXPos(int page, int i, uint16_t val) {
         if (label_Xpos[page][i] != val) {
             HCT
@@ -42,5 +43,7 @@ h2. Source
             else
                 label_Xpos[page][i] = val;
         }
-    }</code></pre>
-*Note: <code>HCT</code> is a macro for making the rest of the library aware that something has changed.*
+    }
+```
+
+**Note: `HCT` is a macro for making the rest of the library aware that something has changed.**
